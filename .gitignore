@@ -29,7 +29,6 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*
 # typescript
 *.tsbuildinfo
 
@@ -73,3 +72,4 @@ yarn-error.*
 *.tsbuildinfo
 
 # @end expo-cli
+config.bat
