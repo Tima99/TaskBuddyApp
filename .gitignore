@@ -72,4 +72,7 @@ yarn-error.*
 *.tsbuildinfo
 
 # @end expo-cli
+!.env.example
+!.env.sample
+!.env.template
 config.bat
